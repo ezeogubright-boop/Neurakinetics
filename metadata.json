@@ -1,0 +1,6 @@
+{
+  "name": "NeuralKinetics",
+  "description": "Full-screen hero section landing page featuring custom video canvas, bionics navigation, and smooth Framer Motion reveal animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
